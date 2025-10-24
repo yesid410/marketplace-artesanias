@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2
+pymongo
+pydantic
+pytest
+python-dotenv
+requests
+docker

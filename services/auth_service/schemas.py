@@ -1,0 +1,1 @@
+# Esquemas Pydantic del servicio auth_service

@@ -1,0 +1,1 @@
+# Modelos de base de datos del servicio auth_service

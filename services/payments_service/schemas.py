@@ -1,0 +1,1 @@
+# Esquemas Pydantic del servicio payments_service
